@@ -15,43 +15,37 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Mern Stack Developer Intern</h4>
+                <h5>Outrix</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Aug 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Contributed to the development of full-stack web applications, including a chat app and task manager, using the MERN (MongoDB, Express.js, React.js, Node.js) stack.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Application Developer</h4>
+                <h5>ServiceNow</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>May 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Qualified CAD exam, demonstrating technical skills in design and drafting. Configured instances, improving system performance and team success.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Data Analytics Intern</h4>
+                <h5>Flipkart S.C.O.A</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>Apr 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Gained hands-on experience through 5-day virtual training and 45-day offline internship, analyzing data and developing solutions with the S.C.O.A team.
             </p>
           </div>
         </div>

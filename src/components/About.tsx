@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I am Kajal Kumari Singh, a B.Tech ECE undergraduate at NIT Patna. I am passionate about full-stack web development, machine learning, and solving complex problems. I continuously strive to learn new technologies and build impactful solutions.
         </p>
       </div>
     </div>
